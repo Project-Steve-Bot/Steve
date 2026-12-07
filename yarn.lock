@@ -5,7 +5,22 @@ __metadata:
   version: 6
   cacheKey: 8
 
-"@discordjs/builders@npm:^1.10.1, @discordjs/builders@npm:^1.7.0":
+"@discordjs/builders@npm:^1.15.0":
+  version: 1.15.0
+  resolution: "@discordjs/builders@npm:1.15.0"
+  dependencies:
+    "@discordjs/formatters": ^0.6.2
+    "@discordjs/util": ^1.2.0
+    "@sapphire/shapeshift": ^4.0.0
+    discord-api-types: ^0.38.50
+    fast-deep-equal: ^3.1.3
+    ts-mixer: ^6.0.4
+    tslib: ^2.6.3
+  checksum: 6ed5ccc2f364045f8ffa24fb2d31df82b2de9a2348c6ab4d3117abecd6e2d17ef1a3d5125511f6043562059a3ed06708825f9a348153d896c6a2eacf0417c539
+  languageName: node
+  linkType: hard
+
+"@discordjs/builders@npm:^1.7.0":
   version: 1.10.1
   resolution: "@discordjs/builders@npm:1.10.1"
   dependencies:
@@ -50,6 +65,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@discordjs/formatters@npm:^0.6.2":
+  version: 0.6.2
+  resolution: "@discordjs/formatters@npm:0.6.2"
+  dependencies:
+    discord-api-types: ^0.38.33
+  checksum: 27b3e4aae2393ec08cf3e24eba07efb628d93aca831c6ee1e9cc80bd0386aabb2518b3289eae2217144011da52d718138af27301a6b177aaa8943a1074f92a83
+  languageName: node
+  linkType: hard
+
 "@discordjs/node-pre-gyp@npm:^0.4.5":
   version: 0.4.5
   resolution: "@discordjs/node-pre-gyp@npm:0.4.5"
@@ -69,20 +93,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/rest@npm:^2.4.3":
-  version: 2.4.3
-  resolution: "@discordjs/rest@npm:2.4.3"
+"@discordjs/rest@npm:^2.5.1, @discordjs/rest@npm:^2.6.3":
+  version: 2.6.3
+  resolution: "@discordjs/rest@npm:2.6.3"
   dependencies:
     "@discordjs/collection": ^2.1.1
-    "@discordjs/util": ^1.1.1
+    "@discordjs/util": ^1.2.0
     "@sapphire/async-queue": ^1.5.3
-    "@sapphire/snowflake": ^3.5.3
+    "@sapphire/snowflake": ^3.5.5
     "@vladfrangu/async_event_emitter": ^2.4.6
-    discord-api-types: ^0.37.119
-    magic-bytes.js: ^1.10.0
+    discord-api-types: ^0.38.50
+    magic-bytes.js: ^1.13.0
     tslib: ^2.6.3
-    undici: 6.21.1
-  checksum: 25b0b4461b0c0a31e49680a21d6985ebf139caedaa2c4ae4d27f84b8d16ae43fae6b2e0f850f95f12627852a61c73172dd602444fbe4f00354a119e1bc78287a
+    undici: ^6.27.0
+  checksum: eee0f0949235f2fbfca3109be3f3b048ae81ac6f314f27f3c227a6c3c8f49e1f2be47f9fb9f5c2e2ec2ccea4e8a7c72f2db62729454275159e1ff92ad980fe1e
   languageName: node
   linkType: hard
 
@@ -93,20 +117,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/ws@npm:^1.2.1":
-  version: 1.2.1
-  resolution: "@discordjs/ws@npm:1.2.1"
+"@discordjs/util@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@discordjs/util@npm:1.2.0"
+  dependencies:
+    discord-api-types: ^0.38.33
+  checksum: 4a79f1de01dc5b21fc55484fed8d144e0092381d258d21fe8b7163a0b79f9e94b776023a41f7d0aed4bfc7be748198d351ab56a1cb632c4d38e04a7e27021151
+  languageName: node
+  linkType: hard
+
+"@discordjs/ws@npm:^1.2.3":
+  version: 1.2.3
+  resolution: "@discordjs/ws@npm:1.2.3"
   dependencies:
     "@discordjs/collection": ^2.1.0
-    "@discordjs/rest": ^2.4.3
+    "@discordjs/rest": ^2.5.1
     "@discordjs/util": ^1.1.0
     "@sapphire/async-queue": ^1.5.2
     "@types/ws": ^8.5.10
     "@vladfrangu/async_event_emitter": ^2.2.4
-    discord-api-types: ^0.37.119
+    discord-api-types: ^0.38.1
     tslib: ^2.6.2
     ws: ^8.17.0
-  checksum: ebdf59f314f5227225106414ea84d9177456518e05638f98603a8adb9f3c8b94c0f8baa0873f3ec9db7f55b08ee9719267f45eac03402f62297217de61760cc9
+  checksum: d91af2b7a131c195517c340259d04574c2a71c25088f3e0f04a670f0ef708c51109d4ea75366cca07e606940ff1655cbfccebc7cdb40656203a594ecffc9a8af
   languageName: node
   linkType: hard
 
@@ -582,14 +615,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/snowflake@npm:3.5.3":
-  version: 3.5.3
-  resolution: "@sapphire/snowflake@npm:3.5.3"
-  checksum: 821add76877e2786ddb1b5cd3ee5de130610b82014972d91a99b4b7ce5475839b9a26f94de322f48a66f9ba2e2c578ffe46a60d06cbb9a36fd8fb96ef78be248
-  languageName: node
-  linkType: hard
-
-"@sapphire/snowflake@npm:^3.5.3":
+"@sapphire/snowflake@npm:3.5.5, @sapphire/snowflake@npm:^3.5.5":
   version: 3.5.5
   resolution: "@sapphire/snowflake@npm:3.5.5"
   checksum: 8f18a99fa2a9bcd7369851dd12abb337e4beaadeb294de50d638466690fe8d037a6e82628021ad5a971c75b6543501b20c72a859f9686ccabd0fd229fe45daed
@@ -661,7 +687,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/utilities@npm:3.18.2, @sapphire/utilities@npm:^3.13.0, @sapphire/utilities@npm:^3.15.3, @sapphire/utilities@npm:^3.18.1":
+"@sapphire/utilities@npm:3.18.3":
+  version: 3.18.3
+  resolution: "@sapphire/utilities@npm:3.18.3"
+  checksum: e42db0305a074e8c20d676d3cd380caf7d44ca43c8a2faa923b453839955295b6a8c4083a98dd89a9b29b154608948e9df6bb0d3ecaffbcaff21a7e47f3f7ee6
+  languageName: node
+  linkType: hard
+
+"@sapphire/utilities@npm:^3.13.0, @sapphire/utilities@npm:^3.15.3, @sapphire/utilities@npm:^3.18.1":
   version: 3.18.2
   resolution: "@sapphire/utilities@npm:3.18.2"
   checksum: 599b6d64989d2eb011a176f6a6b46a0cf2a2a4427f2d06f92fe7a361ea2351d3efc14caf40cd3bccb1d1511ddd4a60e5e51b594638ff4e49e74bacc433f3ef3e
@@ -700,9 +733,9 @@ __metadata:
   linkType: hard
 
 "@types/luxon@npm:^3.4.2":
-  version: 3.7.1
-  resolution: "@types/luxon@npm:3.7.1"
-  checksum: ec5181716f9a744d2be1a4a72c3509670e1030a9271736d95e9e04af075ac6f24f6b35f2934f6d7eab496c1eefd9f81b572ad63fd33fd17a100eb2b315702a77
+  version: 3.7.6
+  resolution: "@types/luxon@npm:3.7.6"
+  checksum: fc7d6a39f040143e65842903b4fd00ce9660a2187d4a874543c50b5fdfeb575f5924418970cce1ead37badf9a57de9a380f1940fdc12be83db8d329a42dd40e8
   languageName: node
   linkType: hard
 
@@ -722,12 +755,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:20.19.39":
-  version: 20.19.39
-  resolution: "@types/node@npm:20.19.39"
+"@types/node@npm:20.19.43":
+  version: 20.19.43
+  resolution: "@types/node@npm:20.19.43"
   dependencies:
     undici-types: ~6.21.0
-  checksum: ebd35fc49e79bb29b9af50b0ca442160c74e9b059e0f814240033b6b757dd15399d9fd1362e32c8246322b1c703f048af793656fc9dfd4c2484cf2b1702f6820
+  checksum: c959b5d256b073da95aa1892acb071b487c2f652f98b2cb75e92657d51b99bd691aa811023fb13acd6752bc1bcb75dc579db02190a4da70926cf6f372011bc4e
   languageName: node
   linkType: hard
 
@@ -754,12 +787,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/ws@npm:8.18.1":
-  version: 8.18.1
-  resolution: "@types/ws@npm:8.18.1"
+"@types/ws@npm:8.18.2":
+  version: 8.18.2
+  resolution: "@types/ws@npm:8.18.2"
   dependencies:
     "@types/node": "*"
-  checksum: 0331b14cde388e2805af66cad3e3f51857db8e68ed91e5b99750915e96fe7572e58296dc99999331bbcf08f0ff00a227a0bb214e991f53c2a5aca7b0e71173fa
+  checksum: 6b92ac97d46f9f7c87c209c28d7c10fc762dd8604e2e5440239ff6eb33410dc142a16d84c76943295f35f29294e67f97f8390f785c60f30308c4c302368b85ee
   languageName: node
   linkType: hard
 
@@ -1157,25 +1190,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:1.8.4":
-  version: 1.8.4
-  resolution: "axios@npm:1.8.4"
+"axios@npm:1.22.0":
+  version: 1.22.0
+  resolution: "axios@npm:1.22.0"
   dependencies:
-    follow-redirects: ^1.15.6
-    form-data: ^4.0.0
-    proxy-from-env: ^1.1.0
-  checksum: e901dc1730bdcd769839b3d93ae6d6457a53d79b19a0eb623ebfea333441259ab51e63ca118baa47a5156567401466ac739f31087b4ee5e6770ab2e227484538
-  languageName: node
-  linkType: hard
-
-"axios@npm:^1.7.7":
-  version: 1.7.9
-  resolution: "axios@npm:1.7.9"
-  dependencies:
-    follow-redirects: ^1.15.6
-    form-data: ^4.0.0
-    proxy-from-env: ^1.1.0
-  checksum: cb8ce291818effda09240cb60f114d5625909b345e10f389a945320e06acf0bc949d0f8422d25720f5dd421362abee302c99f5e97edec4c156c8939814b23d19
+    follow-redirects: ^1.16.2
+    form-data: ^4.0.6
+    https-proxy-agent: ^5.0.1
+  checksum: 4e90fb01eb56e1930075dbe98cf2d5b3fa86d171f4d8bfd781d9c40876aafaa23eec135256662caf1426913b1b91ff6914a406cae2f605e0758ca4b8ee68ec35
   languageName: node
   linkType: hard
 
@@ -1607,23 +1629,31 @@ __metadata:
   languageName: node
   linkType: hard
 
+"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50":
+  version: 0.38.62
+  resolution: "discord-api-types@npm:0.38.62"
+  checksum: f08a9b74c0cae114b5c232a55c3f86abf5a18acccf73dd8f1607046055a3bb770ccc86471d73fabdad30b1123877bee852a9a1cb0f5622a7ea1539f5586531f2
+  languageName: node
+  linkType: hard
+
 "discord.js@npm:^14.18.0":
-  version: 14.18.0
-  resolution: "discord.js@npm:14.18.0"
+  version: 14.28.1
+  resolution: "discord.js@npm:14.28.1"
   dependencies:
-    "@discordjs/builders": ^1.10.1
+    "@discordjs/builders": ^1.15.0
     "@discordjs/collection": 1.5.3
-    "@discordjs/formatters": ^0.6.0
-    "@discordjs/rest": ^2.4.3
-    "@discordjs/util": ^1.1.1
-    "@discordjs/ws": ^1.2.1
-    "@sapphire/snowflake": 3.5.3
-    discord-api-types: ^0.37.119
+    "@discordjs/formatters": ^0.6.2
+    "@discordjs/rest": ^2.6.3
+    "@discordjs/util": ^1.2.0
+    "@discordjs/ws": ^1.2.3
+    "@sapphire/snowflake": 3.5.5
+    discord-api-types: ^0.38.50
     fast-deep-equal: 3.1.3
     lodash.snakecase: 4.1.1
+    magic-bytes.js: ^1.13.0
     tslib: ^2.6.3
-    undici: 6.21.1
-  checksum: 31bdfb5bec4d8089405cead1057dfd5df848305c222285535bfaddb0325b95d761a0b8ef818ef7f920fd720874164e8db78046f61d1789024698b4028257da09
+    undici: ^6.27.0
+  checksum: 0662349f87e2a7a9330e65b7d22d41b024121877c0d12a476f5e47b2b369492529ae12d59bba66c1c4061b870c51edb2d8d3cb2e130724c715904e6710b4b586
   languageName: node
   linkType: hard
 
@@ -2090,13 +2120,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"follow-redirects@npm:^1.15.6":
-  version: 1.15.9
-  resolution: "follow-redirects@npm:1.15.9"
+"follow-redirects@npm:^1.16.2":
+  version: 1.16.3
+  resolution: "follow-redirects@npm:1.16.3"
   peerDependenciesMeta:
     debug:
       optional: true
-  checksum: 859e2bacc7a54506f2bf9aacb10d165df78c8c1b0ceb8023f966621b233717dab56e8d08baadc3ad3b9db58af290413d585c999694b7c146aaf2616340c3d2a6
+  checksum: 5500c44e473b8eb8f85ce43703f6fa93ffe63a2943dfca479ead0f08c6ad756b75696e5b8a654446b01feb0e63dd0c4f0192a8e2049c43e523567e7a1835aff3
   languageName: node
   linkType: hard
 
@@ -2119,14 +2149,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"form-data@npm:^4.0.0":
-  version: 4.0.1
-  resolution: "form-data@npm:4.0.1"
+"form-data@npm:^4.0.6":
+  version: 4.0.6
+  resolution: "form-data@npm:4.0.6"
   dependencies:
     asynckit: ^0.4.0
     combined-stream: ^1.0.8
-    mime-types: ^2.1.12
-  checksum: ccee458cd5baf234d6b57f349fe9cc5f9a2ea8fd1af5ecda501a18fd1572a6dd3bf08a49f00568afd995b6a65af34cb8dec083cf9d582c4e621836499498dd84
+    es-set-tostringtag: ^2.1.0
+    hasown: ^2.0.4
+    mime-types: ^2.1.35
+  checksum: e51b9e97678c250c872cd4ec3e5eaa8fa43bee4b1acf8274c337308aebc6aebb0553091ce0810612826601ffafed9dace12504a63c6ef16c57fffcd7dcfec457
   languageName: node
   linkType: hard
 
@@ -2431,6 +2463,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"hasown@npm:^2.0.4":
+  version: 2.0.4
+  resolution: "hasown@npm:2.0.4"
+  dependencies:
+    function-bind: ^1.1.2
+  checksum: 4bd8f916b629e06324853593ffbdd45e200022952a85ad0c967f3bd4c2e4c7e1f9a9766fbe6186f60bd394e0afc73e719730caa1da15cd9bd832b7cdf53fd26c
+  languageName: node
+  linkType: hard
+
 "hosted-git-info@npm:^2.1.4":
   version: 2.8.9
   resolution: "hosted-git-info@npm:2.8.9"
@@ -2455,7 +2496,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"https-proxy-agent@npm:^5.0.0":
+"https-proxy-agent@npm:^5.0.0, https-proxy-agent@npm:^5.0.1":
   version: 5.0.1
   resolution: "https-proxy-agent@npm:5.0.1"
   dependencies:
@@ -2947,10 +2988,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-bytes.js@npm:^1.10.0":
-  version: 1.10.0
-  resolution: "magic-bytes.js@npm:1.10.0"
-  checksum: c10e7fc3fe584e4b0767554fb6a12dfc4a9db0782d5005cbdd46bc9b36a8bb420f5266a4b02e089ea4db587937fde289ea467a7a379ad969fb906bf4a0ec3f38
+"magic-bytes.js@npm:^1.13.0":
+  version: 1.13.1
+  resolution: "magic-bytes.js@npm:1.13.1"
+  checksum: d7c5eb145afea38bd0d079fdb365587729f359c61773354d5fa424fc6945aaa5f422ce7f6c3ac5e5aba81b6c16a5b87e17e9e460889d4d62c2df80e9959ae4b8
   languageName: node
   linkType: hard
 
@@ -3034,7 +3075,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mime-types@npm:^2.1.12":
+"mime-types@npm:^2.1.35":
   version: 2.1.35
   resolution: "mime-types@npm:2.1.35"
   dependencies:
@@ -3205,26 +3246,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"module-alias@npm:2.3.4":
-  version: 2.3.4
-  resolution: "module-alias@npm:2.3.4"
-  checksum: 8219e8b3191d47cd71ffda4340f35047a9de30ce7d918d3588702c98c16bc092cac17f0690dfa35ba225d0d65fbbc00f84f5aa31b9a8304fadc63210f19ccd28
-  languageName: node
-  linkType: hard
-
-"moment-timezone@npm:^0.5.45":
-  version: 0.5.47
-  resolution: "moment-timezone@npm:0.5.47"
-  dependencies:
-    moment: ^2.29.4
-  checksum: 6288a9d653b902bd913f1dca24426ad71e5a98cd98684139e3ed74e635289e6acde62450735364fd3758d6ac836a1eaab859c08d0252587a377192f25f0bda5a
-  languageName: node
-  linkType: hard
-
-"moment@npm:^2.29.4":
-  version: 2.30.1
-  resolution: "moment@npm:2.30.1"
-  checksum: 859236bab1e88c3e5802afcf797fc801acdbd0ee509d34ea3df6eea21eb6bcc2abd4ae4e4e64aa7c986aa6cba563c6e62806218e6412a765010712e5fa121ba6
+"module-alias@npm:2.3.5":
+  version: 2.3.5
+  resolution: "module-alias@npm:2.3.5"
+  checksum: 4d4e9f67f2470566b988abcdb9ea96c1be98dab68ad8f909ec5efc3c2d02340b90924b75dbcf1933d385527381b64da52d0fe402e631f35d450195c953b13369
   languageName: node
   linkType: hard
 
@@ -3239,8 +3264,8 @@ __metadata:
   linkType: hard
 
 "mongodb@npm:^6.13.0":
-  version: 6.21.0
-  resolution: "mongodb@npm:6.21.0"
+  version: 6.22.0
+  resolution: "mongodb@npm:6.22.0"
   dependencies:
     "@mongodb-js/saslprep": ^1.3.0
     bson: ^6.10.4
@@ -3268,7 +3293,7 @@ __metadata:
       optional: true
     socks:
       optional: true
-  checksum: 0f6d1a399e367e1462a4ccd6e724b89d66054c5d5fbca384e3da83f8f73fee2206d3c43feb2031b4a9520be258281581483eaac891c83cba74c54c78039ab46a
+  checksum: 808a70ec4ee9910d2f0184960eddc1f69bd577a1db3be59569e813620d534f5a54fc8bd3900ca831d88da953027fe4116295537f6db11ccfa831e915fd311fe5
   languageName: node
   linkType: hard
 
@@ -3359,15 +3384,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-ical@npm:^0.20.1":
-  version: 0.20.1
-  resolution: "node-ical@npm:0.20.1"
+"node-ical@npm:^0.27.0":
+  version: 0.27.7
+  resolution: "node-ical@npm:0.27.7"
   dependencies:
-    axios: ^1.7.7
-    moment-timezone: ^0.5.45
-    rrule: 2.8.1
-    uuid: ^10.0.0
-  checksum: 047638b59ef2d46a09c6952ff346bad8638725921ce1b1cbf7ebfe517344ccce71624a639c3417f7df72fab0749c440ebd46f57b675905a7e2d6a2bd5718a2b5
+    rrule-temporal: ^2.2.8
+    temporal-polyfill: ^1.0.6
+  checksum: 1df53813dce082f3adf31869ef8a7f89eaf01e7b87d95c04ff9d6c01cc61b9b2559fd0669358039608267e08a0e3b5d9e4b60fa0b883a75c61f925c62731c977
   languageName: node
   linkType: hard
 
@@ -3709,13 +3732,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"proxy-from-env@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "proxy-from-env@npm:1.1.0"
-  checksum: ed7fcc2ba0a33404958e34d95d18638249a68c430e30fcb6c478497d72739ba64ce9810a24f53a7d921d0c065e5b78e3822759800698167256b04659366ca4d4
-  languageName: node
-  linkType: hard
-
 "ps-tree@npm:^1.2.0":
   version: 1.2.0
   resolution: "ps-tree@npm:1.2.0"
@@ -3880,12 +3896,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rrule@npm:2.8.1":
-  version: 2.8.1
-  resolution: "rrule@npm:2.8.1"
+"rrule-temporal@npm:^2.2.8":
+  version: 2.3.1
+  resolution: "rrule-temporal@npm:2.3.1"
   dependencies:
-    tslib: ^2.4.0
-  checksum: 77f3750d90f7ec76f2435d4e0b5f860e20b94d8b0cedf2e94803f8050f8f7e3898153db9790cd4e3aaaf0c2db99b0a912e955fbd0200368ffd4318ec3bc0c88f
+    temporal-spec: ^1.0.0
+  checksum: c1b2a714fff8a6c3670cfbeaa087a8c5cfc82437df4c7501670f19d1296adca35f9d157e80bcd042285a9100562effd17bdad8634971ee0e775b744a9a2debe4
   languageName: node
   linkType: hard
 
@@ -4258,16 +4274,16 @@ __metadata:
     "@sapphire/time-utilities": 1.7.14
     "@sapphire/ts-config": ^5.0.0
     "@sapphire/type": ^2.6.0
-    "@sapphire/utilities": 3.18.2
+    "@sapphire/utilities": 3.18.3
     "@skyra/env-utilities": ^1.2.1
     "@types/common-tags": 1.8.4
     "@types/luxon": ^3.4.2
-    "@types/node": 20.19.39
+    "@types/node": 20.19.43
     "@types/node-cron": 3.0.11
-    "@types/ws": 8.18.1
+    "@types/ws": 8.18.2
     "@typescript-eslint/eslint-plugin": 6.21.0
     "@typescript-eslint/parser": 6.21.0
-    axios: 1.8.4
+    axios: 1.22.0
     canvas: 2.11.2
     chart.js: 3.9.1
     chartjs-node-canvas: 4.1.6
@@ -4279,17 +4295,17 @@ __metadata:
     eslint: 8.57.1
     eslint-plugin-deprecation: 1.5.0
     luxon: ^3.5.0
-    module-alias: 2.3.4
+    module-alias: 2.3.5
     mongodb: ^6.13.0
     node-cron: 3.0.3
-    node-ical: ^0.20.1
+    node-ical: ^0.27.0
     npm-run-all: 4.1.5
     pdf2json: ^3.0.3
     pretty-ms: 7.0.1
     reflect-metadata: 0.2.2
     rimraf: 4.4.1
     tsc-watch: 6.3.1
-    tslib: 2.8.1
+    tslib: 2.9.1
     typescript: ^5.7.3
   languageName: unknown
   linkType: soft
@@ -4476,6 +4492,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"temporal-polyfill@npm:^1.0.6":
+  version: 1.0.9
+  resolution: "temporal-polyfill@npm:1.0.9"
+  dependencies:
+    temporal-spec: 1.0.1
+    temporal-utils: 1.0.5
+  checksum: e7c42cc5b5be800a408845acc443880356d9cfd1dabb5d52471fa8ce543872486339e0844b983370e4e8f1ea780bed72ddb664015cd44191f0a008b1f4857716
+  languageName: node
+  linkType: hard
+
+"temporal-spec@npm:1.0.1, temporal-spec@npm:^1.0.0":
+  version: 1.0.1
+  resolution: "temporal-spec@npm:1.0.1"
+  checksum: 53ca10f6d9b0b6e2f317dbb3eae1b3f01dad5b13db82ee5062257db04987eb585404cc385d50bafaf8f7a567c92e8deef86dc88f9df6b826826be9b897af1256
+  languageName: node
+  linkType: hard
+
+"temporal-utils@npm:1.0.5":
+  version: 1.0.5
+  resolution: "temporal-utils@npm:1.0.5"
+  checksum: 96c8be9180a312a32a7fafbaba20e800bd843b3dfeb8858808dabad7ae5657a36910eb830fc4f297629ddffc06c679bc5253613e925fe5605f9e433bb3c6fcec
+  languageName: node
+  linkType: hard
+
 "text-table@npm:^0.2.0":
   version: 0.2.0
   resolution: "text-table@npm:0.2.0"
@@ -4547,10 +4587,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.8.1, tslib@npm:^2.3.1, tslib@npm:^2.4.0, tslib@npm:^2.6.2, tslib@npm:^2.6.3, tslib@npm:^2.8.1":
-  version: 2.8.1
-  resolution: "tslib@npm:2.8.1"
-  checksum: e4aba30e632b8c8902b47587fd13345e2827fa639e7c3121074d5ee0880723282411a8838f830b55100cbe4517672f84a2472667d355b81e8af165a55dc6203a
+"tslib@npm:2.9.1":
+  version: 2.9.1
+  resolution: "tslib@npm:2.9.1"
+  checksum: 40f590cef617a6ad220ac521a0dd8b8c48faf1494468c195c792dc212b293260b7606ffd505aa52328a07954304e5c2631eb8f884034db2286a98efd1aa1686f
   languageName: node
   linkType: hard
 
@@ -4558,6 +4598,13 @@ __metadata:
   version: 1.14.1
   resolution: "tslib@npm:1.14.1"
   checksum: dbe628ef87f66691d5d2959b3e41b9ca0045c3ee3c7c7b906cc1e328b39f199bb1ad9e671c39025bd56122ac57dfbf7385a94843b1cc07c60a4db74795829acd
+  languageName: node
+  linkType: hard
+
+"tslib@npm:^2.3.1, tslib@npm:^2.6.2, tslib@npm:^2.6.3, tslib@npm:^2.8.1":
+  version: 2.8.1
+  resolution: "tslib@npm:2.8.1"
+  checksum: e4aba30e632b8c8902b47587fd13345e2827fa639e7c3121074d5ee0880723282411a8838f830b55100cbe4517672f84a2472667d355b81e8af165a55dc6203a
   languageName: node
   linkType: hard
 
@@ -4687,10 +4734,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:6.21.1":
-  version: 6.21.1
-  resolution: "undici@npm:6.21.1"
-  checksum: 2efc52f77224754a2efa7cb6459829f3c93c8321d17e76f574a904b353783d95073b6116f5b15637c4845d98c9dc5a019b809cb9d63b3529267e7727c49f6996
+"undici@npm:^6.27.0":
+  version: 6.29.2
+  resolution: "undici@npm:6.29.2"
+  checksum: 4b45504b491fabb7205efdae0e6c566dcf6bc23468acc789b3a360631459895200b62a18d8a1851716dc7e66bdcdd399ca52251937b9bd7986be9edd7592881f
   languageName: node
   linkType: hard
 
@@ -4741,15 +4788,6 @@ __metadata:
   bin:
     uuid: dist/bin/uuid
   checksum: 5575a8a75c13120e2f10e6ddc801b2c7ed7d8f3c8ac22c7ed0c7b2ba6383ec0abda88c905085d630e251719e0777045ae3236f04c812184b7c765f63a70e58df
-  languageName: node
-  linkType: hard
-
-"uuid@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "uuid@npm:10.0.0"
-  bin:
-    uuid: dist/bin/uuid
-  checksum: 4b81611ade2885d2313ddd8dc865d93d8dccc13ddf901745edca8f86d99bc46d7a330d678e7532e7ebf93ce616679fb19b2e3568873ac0c14c999032acb25869
   languageName: node
   linkType: hard
 
